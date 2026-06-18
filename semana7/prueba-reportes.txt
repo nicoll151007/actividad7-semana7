@@ -1,0 +1,17 @@
+las respuetas esperadas al consultar fueron:
+
+POST
+{
+  "mensaje": "Reporte registrado",
+  "reporte": {
+    "id": 1,
+
+    GET
+
+    [
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
